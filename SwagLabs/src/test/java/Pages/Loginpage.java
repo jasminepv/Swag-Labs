@@ -8,6 +8,7 @@ public class Loginpage {
 	By usernamefield=By.id("user-name");
     By passwordfield=By.id("password");
     By loginbutton=By.id("login-button");
+	//By .quit();
     
     
      public Loginpage(WebDriver driver){
